@@ -1,0 +1,1 @@
+https://github.com/uxh/shadowsocks_bash.wiki.git
